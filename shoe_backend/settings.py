@@ -138,8 +138,8 @@ DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 DEFAULT_TO_EMAIL = "devakimathivarma@Gmail.com"
 
 CORS_ALLOWED_ORIGINS = [
-  "http://localhost:5173",  # Vite dev server or CRA localhost origin
-  "http://localhost:3000",
+  "https://shoe-e-commerce-website-frontend.vercel.app",  # Vite dev server or CRA localhost origin
+
 ]
 # REST Framework + JWT
 REST_FRAMEWORK = {
