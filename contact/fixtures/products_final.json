@@ -1,0 +1,6202 @@
+[
+  {
+    "model": "contact.product",
+    "pk": 1,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Crocs",
+      "name": "Puma Crocs Brown",
+      "short_description": "Brown crocs shoe",
+      "mrp": "4904.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This crocs shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/1/image1.jpg",
+      "thumb_images": [
+        "products/brands/1/thumb1.jpg",
+        "products/brands/1/thumb2.jpg",
+        "products/brands/1/thumb3.jpg",
+        "products/brands/1/thumb4.jpg",
+        "products/brands/1/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Crocs"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r1a",
+          "reviewer_name": "Vandana",
+          "avatar": "avatars/vandana.png",
+          "location": "Kolkata",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Puma Crocs in Brown is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-09-14T17:43:27.081610"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 2,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Puma Becket Orange",
+      "short_description": "Orange becket shoe",
+      "mrp": "3553.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This becket shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/2/image2.jpg",
+      "thumb_images": [
+        "products/brands/2/thumb1.jpg",
+        "products/brands/2/thumb2.jpg",
+        "products/brands/2/thumb3.jpg",
+        "products/brands/2/thumb4.jpg",
+        "products/brands/2/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r2a",
+          "reviewer_name": "Deepa",
+          "avatar": "avatars/deepa.png",
+          "location": "Goa",
+          "title": "Excellent Quality",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 5
+          },
+          "comment": "Puma Becket in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-02T17:43:27.081653"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 3,
+    "fields": {
+      "type": "Mens",
+      "category": "Sandals",
+      "subcategory": "Flip Flop",
+      "name": "Lunar Flip Flop Black",
+      "short_description": "Black flip flop shoe",
+      "mrp": "3331.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This flip flop shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/3/image3.jpg",
+      "thumb_images": [
+        "products/mens/3/thumb1.jpg",
+        "products/mens/3/thumb2.jpg",
+        "products/mens/3/thumb3.jpg",
+        "products/mens/3/thumb4.jpg",
+        "products/mens/3/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Flip Flop"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r3a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Chennai",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Lunar Flip Flop in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-02-13T17:43:27.081677"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 4,
+    "fields": {
+      "type": "Kids",
+      "category": "Boys",
+      "subcategory": "Trainers",
+      "name": "Regatta Trainers Grey",
+      "short_description": "Grey trainers shoe",
+      "mrp": "2867.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This trainers shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/4/image4.jpg",
+      "thumb_images": [
+        "products/kids/4/thumb1.jpg",
+        "products/kids/4/thumb2.jpg",
+        "products/kids/4/thumb3.jpg",
+        "products/kids/4/thumb4.jpg",
+        "products/kids/4/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r4a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Mumbai",
+          "title": "Stylish & Durable",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Regatta Trainers in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-20T17:43:27.081698"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 5,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Crocs",
+      "name": "Regatta Crocs Brown",
+      "short_description": "Brown crocs shoe",
+      "mrp": "1504.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This crocs shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/5/image5.jpg",
+      "thumb_images": [
+        "products/brands/5/thumb1.jpg",
+        "products/brands/5/thumb2.jpg",
+        "products/brands/5/thumb3.jpg",
+        "products/brands/5/thumb4.jpg",
+        "products/brands/5/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Crocs"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r5a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Goa",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Regatta Crocs in Brown is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-04-08T17:43:27.081719"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 6,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Puma Casual Black",
+      "short_description": "Black casual shoe",
+      "mrp": "3324.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This casual shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/6/image6.jpg",
+      "thumb_images": [
+        "products/mens/6/thumb1.jpg",
+        "products/mens/6/thumb2.jpg",
+        "products/mens/6/thumb3.jpg",
+        "products/mens/6/thumb4.jpg",
+        "products/mens/6/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r6a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Goa",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Puma Casual in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-07-10T17:43:27.081743"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 7,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Running",
+      "name": "Puma Running Pink",
+      "short_description": "Pink running shoe",
+      "mrp": "3571.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This running shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/7/image7.jpg",
+      "thumb_images": [
+        "products/mens/7/thumb1.jpg",
+        "products/mens/7/thumb2.jpg",
+        "products/mens/7/thumb3.jpg",
+        "products/mens/7/thumb4.jpg",
+        "products/mens/7/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Running"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r7a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Mumbai",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Puma Running in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-11-27T17:43:27.081771"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 8,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Sandals",
+      "name": "Becket Sandals Blue",
+      "short_description": "Blue sandals shoe",
+      "mrp": "2431.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This sandals shoe from Becket is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/8/image8.jpg",
+      "thumb_images": [
+        "products/kids/8/thumb1.jpg",
+        "products/kids/8/thumb2.jpg",
+        "products/kids/8/thumb3.jpg",
+        "products/kids/8/thumb4.jpg",
+        "products/kids/8/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sandals"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Becket"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r8a",
+          "reviewer_name": "Simran",
+          "avatar": "avatars/simran.png",
+          "location": "Delhi",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Becket Sandals in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-04-29T17:43:27.081805"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 9,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lunar",
+      "name": "Lambretta Lunar Orange",
+      "short_description": "Orange lunar shoe",
+      "mrp": "4354.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This lunar shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/9/image3.jpg",
+      "thumb_images": [
+        "products/brands/9/thumb1.jpg",
+        "products/brands/9/thumb2.jpg",
+        "products/brands/9/thumb3.jpg",
+        "products/brands/9/thumb4.jpg",
+        "products/brands/9/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lunar"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r9a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Lucknow",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Lambretta Lunar in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-15T17:43:27.081836"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 10,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Lunar Casual Grey",
+      "short_description": "Grey casual shoe",
+      "mrp": "2368.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This casual shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/10/image10.jpg",
+      "thumb_images": [
+        "products/mens/10/thumb1.jpg",
+        "products/mens/10/thumb2.jpg",
+        "products/mens/10/thumb3.jpg",
+        "products/mens/10/thumb4.jpg",
+        "products/mens/10/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r10a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Jaipur",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Lunar Casual in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-04-16T17:43:27.081864"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 11,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Crocs",
+      "name": "Adidas Crocs Blue",
+      "short_description": "Blue crocs shoe",
+      "mrp": "1568.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This crocs shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/11/image11.jpg",
+      "thumb_images": [
+        "products/brands/11/thumb1.jpg",
+        "products/brands/11/thumb2.jpg",
+        "products/brands/11/thumb3.jpg",
+        "products/brands/11/thumb4.jpg",
+        "products/brands/11/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Crocs"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r11a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Pune",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Adidas Crocs in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-09-06T17:43:27.081883"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 12,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Lambretta Casual Orange",
+      "short_description": "Orange casual shoe",
+      "mrp": "1634.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This casual shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/12/image12.jpg",
+      "thumb_images": [
+        "products/mens/12/thumb1.jpg",
+        "products/mens/12/thumb2.jpg",
+        "products/mens/12/thumb3.jpg",
+        "products/mens/12/thumb4.jpg",
+        "products/mens/12/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r12a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Delhi",
+          "title": "Stylish & Durable",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Lambretta Casual in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-11-08T17:43:27.081901"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 13,
+    "fields": {
+      "type": "Mens",
+      "category": "Boots",
+      "subcategory": "Ankle",
+      "name": "Marvel Ankle Grey",
+      "short_description": "Grey ankle shoe",
+      "mrp": "3579.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This ankle shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/13/image13.jpg",
+      "thumb_images": [
+        "products/mens/13/thumb1.jpg",
+        "products/mens/13/thumb2.jpg",
+        "products/mens/13/thumb3.jpg",
+        "products/mens/13/thumb4.jpg",
+        "products/mens/13/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Ankle"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r13a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Chennai",
+          "title": "Stylish & Durable",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Marvel Ankle in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-04T17:43:27.081919"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 14,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Adidas Marvel White",
+      "short_description": "White marvel shoe",
+      "mrp": "4175.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This marvel shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/14/image14.jpg",
+      "thumb_images": [
+        "products/brands/14/thumb1.jpg",
+        "products/brands/14/thumb2.jpg",
+        "products/brands/14/thumb3.jpg",
+        "products/brands/14/thumb4.jpg",
+        "products/brands/14/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r14a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Delhi",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 5
+          },
+          "comment": "Adidas Marvel in White is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-16T17:43:27.081936"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 15,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Skechers Casual Black",
+      "short_description": "Black casual shoe",
+      "mrp": "1649.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This casual shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/15/image15.jpg",
+      "thumb_images": [
+        "products/mens/15/thumb1.jpg",
+        "products/mens/15/thumb2.jpg",
+        "products/mens/15/thumb3.jpg",
+        "products/mens/15/thumb4.jpg",
+        "products/mens/15/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r15a",
+          "reviewer_name": "Rajni",
+          "avatar": "avatars/rajni.png",
+          "location": "Lucknow",
+          "title": "Excellent Quality",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Skechers Casual in Black is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-10-17T17:43:27.081953"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 16,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Regatta",
+      "name": "Becket Regatta Orange",
+      "short_description": "Orange regatta shoe",
+      "mrp": "3423.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This regatta shoe from Becket is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/16/image16.jpg",
+      "thumb_images": [
+        "products/brands/16/thumb1.jpg",
+        "products/brands/16/thumb2.jpg",
+        "products/brands/16/thumb3.jpg",
+        "products/brands/16/thumb4.jpg",
+        "products/brands/16/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Regatta"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Becket"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r16a",
+          "reviewer_name": "Simran",
+          "avatar": "avatars/simran.png",
+          "location": "Bengaluru",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Becket Regatta in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-09T17:43:27.081971"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 17,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Regatta Sneakers Yellow",
+      "short_description": "Yellow sneakers shoe",
+      "mrp": "2975.00",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This sneakers shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Yellow color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/17/image17.jpg",
+      "thumb_images": [
+        "products/kids/17/thumb1.jpg",
+        "products/kids/17/thumb2.jpg",
+        "products/kids/17/thumb3.jpg",
+        "products/kids/17/thumb4.jpg",
+        "products/kids/17/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Yellow"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r17a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Bengaluru",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Regatta Sneakers in Yellow is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-11-22T17:43:27.081989"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 18,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Trainers",
+      "name": "Lunar Trainers Orange",
+      "short_description": "Orange trainers shoe",
+      "mrp": "4048.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This trainers shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/18/image18.jpg",
+      "thumb_images": [
+        "products/kids/18/thumb1.jpg",
+        "products/kids/18/thumb2.jpg",
+        "products/kids/18/thumb3.jpg",
+        "products/kids/18/thumb4.jpg",
+        "products/kids/18/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r18a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Hyderabad",
+          "title": "Superb Choice",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Lunar Trainers in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-01-15T17:43:27.082007"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 19,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Lunar Clearance Grey",
+      "short_description": "Grey clearance shoe",
+      "mrp": "1782.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This clearance shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/19/image19.jpg",
+      "thumb_images": [
+        "products/offers/19/thumb1.jpg",
+        "products/offers/19/thumb2.jpg",
+        "products/offers/19/thumb3.jpg",
+        "products/offers/19/thumb4.jpg",
+        "products/offers/19/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r19a",
+          "reviewer_name": "Maya",
+          "avatar": "avatars/maya.png",
+          "location": "Jaipur",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Lunar Clearance in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-07-16T17:43:27.082055"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 20,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Crocs",
+      "name": "Adidas Crocs Pink",
+      "short_description": "Pink crocs shoe",
+      "mrp": "2568.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This crocs shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/20/image20.jpg",
+      "thumb_images": [
+        "products/brands/20/thumb1.jpg",
+        "products/brands/20/thumb2.jpg",
+        "products/brands/20/thumb3.jpg",
+        "products/brands/20/thumb4.jpg",
+        "products/brands/20/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Crocs"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r20a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Lucknow",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Adidas Crocs in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-15T17:43:27.082078"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 21,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Kickers",
+      "name": "Reebok Kickers Blue",
+      "short_description": "Blue kickers shoe",
+      "mrp": "2246.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This kickers shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/21/image21.jpg",
+      "thumb_images": [
+        "products/brands/21/thumb1.jpg",
+        "products/brands/21/thumb2.jpg",
+        "products/brands/21/thumb3.jpg",
+        "products/brands/21/thumb4.jpg",
+        "products/brands/21/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Kickers"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r21a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Kolkata",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Reebok Kickers in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-10-07T17:43:27.082096"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 22,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Slider",
+      "name": "Adidas Slider White",
+      "short_description": "White slider shoe",
+      "mrp": "3298.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This slider shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/22/image22.jpg",
+      "thumb_images": [
+        "products/womens/22/thumb1.jpg",
+        "products/womens/22/thumb2.jpg",
+        "products/womens/22/thumb3.jpg",
+        "products/womens/22/thumb4.jpg",
+        "products/womens/22/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Slider"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r22a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Delhi",
+          "title": "Good Value",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Adidas Slider in White is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-17T17:43:27.082115"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 23,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Crocs Marvel Orange",
+      "short_description": "Orange marvel shoe",
+      "mrp": "3126.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This marvel shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/23/image23.jpg",
+      "thumb_images": [
+        "products/brands/23/thumb1.jpg",
+        "products/brands/23/thumb2.jpg",
+        "products/brands/23/thumb3.jpg",
+        "products/brands/23/thumb4.jpg",
+        "products/brands/23/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r23a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Chennai",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Crocs Marvel in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-20T17:43:27.082132"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 24,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Kickers",
+      "name": "Reebok Kickers Pink",
+      "short_description": "Pink kickers shoe",
+      "mrp": "1704.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This kickers shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/24/image24.jpg",
+      "thumb_images": [
+        "products/brands/24/thumb1.jpg",
+        "products/brands/24/thumb2.jpg",
+        "products/brands/24/thumb3.jpg",
+        "products/brands/24/thumb4.jpg",
+        "products/brands/24/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Kickers"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r24a",
+          "reviewer_name": "Maya",
+          "avatar": "avatars/maya.png",
+          "location": "Pune",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Reebok Kickers in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-29T17:43:27.082158"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 25,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Regatta",
+      "name": "Lunar Regatta Brown",
+      "short_description": "Brown regatta shoe",
+      "mrp": "1794.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This regatta shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/25/image1.jpg",
+      "thumb_images": [
+        "products/brands/25/thumb1.jpg",
+        "products/brands/25/thumb2.jpg",
+        "products/brands/25/thumb3.jpg",
+        "products/brands/25/thumb4.jpg",
+        "products/brands/25/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Regatta"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r25a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Goa",
+          "title": "Good Value",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Lunar Regatta in Brown is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-06-06T17:43:27.082186"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 26,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Regatta",
+      "name": "Reebok Regatta White",
+      "short_description": "White regatta shoe",
+      "mrp": "2041.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This regatta shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/26/image1.jpg",
+      "thumb_images": [
+        "products/brands/26/thumb1.jpg",
+        "products/brands/26/thumb2.jpg",
+        "products/brands/26/thumb3.jpg",
+        "products/brands/26/thumb4.jpg",
+        "products/brands/26/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Regatta"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r26a",
+          "reviewer_name": "Arjun",
+          "avatar": "avatars/arjun.png",
+          "location": "Hyderabad",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Reebok Regatta in White is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-09-03T17:43:27.082205"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 27,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lambretta",
+      "name": "Crocs Lambretta Brown",
+      "short_description": "Brown lambretta shoe",
+      "mrp": "1922.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This lambretta shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/27/image1.jpg",
+      "thumb_images": [
+        "products/brands/27/thumb1.jpg",
+        "products/brands/27/thumb2.jpg",
+        "products/brands/27/thumb3.jpg",
+        "products/brands/27/thumb4.jpg",
+        "products/brands/27/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lambretta"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r27a",
+          "reviewer_name": "Yamini",
+          "avatar": "avatars/yamini.png",
+          "location": "Jaipur",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Crocs Lambretta in Brown is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-08-10T17:43:27.082223"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 28,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Trainers",
+      "name": "Crocs Trainers Brown",
+      "short_description": "Brown trainers shoe",
+      "mrp": "3259.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This trainers shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/28/image1.jpg",
+      "thumb_images": [
+        "products/kids/28/thumb1.jpg",
+        "products/kids/28/thumb2.jpg",
+        "products/kids/28/thumb3.jpg",
+        "products/kids/28/thumb4.jpg",
+        "products/kids/28/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r28a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Delhi",
+          "title": "Good Value",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Crocs Trainers in Brown is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-04-21T17:43:27.082241"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 29,
+    "fields": {
+      "type": "Mens",
+      "category": "Sandals",
+      "subcategory": "Slide",
+      "name": "Regatta Slide Green",
+      "short_description": "Green slide shoe",
+      "mrp": "4664.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This slide shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/29/image1.jpg",
+      "thumb_images": [
+        "products/mens/29/thumb1.jpg",
+        "products/mens/29/thumb2.jpg",
+        "products/mens/29/thumb3.jpg",
+        "products/mens/29/thumb4.jpg",
+        "products/mens/29/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Slide"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r29a",
+          "reviewer_name": "Priya",
+          "avatar": "avatars/priya.png",
+          "location": "Pune",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Regatta Slide in Green is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-01-17T17:43:27.082268"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 30,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Sport",
+      "name": "Kickers Sport Black",
+      "short_description": "Black sport shoe",
+      "mrp": "2487.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This sport shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/30/image1.jpg",
+      "thumb_images": [
+        "products/womens/30/thumb1.jpg",
+        "products/womens/30/thumb2.jpg",
+        "products/womens/30/thumb3.jpg",
+        "products/womens/30/thumb4.jpg",
+        "products/womens/30/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sport"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r30a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Bengaluru",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Kickers Sport in Black is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-09-16T17:43:27.082288"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 31,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Skechers Clearance Blue",
+      "short_description": "Blue clearance shoe",
+      "mrp": "1492.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This clearance shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/31/image1.jpg",
+      "thumb_images": [
+        "products/offers/31/thumb1.jpg",
+        "products/offers/31/thumb2.jpg",
+        "products/offers/31/thumb3.jpg",
+        "products/offers/31/thumb4.jpg",
+        "products/offers/31/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r31a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Hyderabad",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Skechers Clearance in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-05T17:43:27.082306"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 32,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Marvel Marvel Yellow",
+      "short_description": "Yellow marvel shoe",
+      "mrp": "2533.00",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This marvel shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Yellow color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/32/image1.jpg",
+      "thumb_images": [
+        "products/brands/32/thumb1.jpg",
+        "products/brands/32/thumb2.jpg",
+        "products/brands/32/thumb3.jpg",
+        "products/brands/32/thumb4.jpg",
+        "products/brands/32/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Yellow"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r32a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Chennai",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Marvel in Yellow is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-08-17T17:43:27.082332"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 33,
+    "fields": {
+      "type": "Kids",
+      "category": "Boys",
+      "subcategory": "Boots",
+      "name": "Becket Boots Red",
+      "short_description": "Red boots shoe",
+      "mrp": "4277.00",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This boots shoe from Becket is designed with high-quality materials for comfort, durability, and style. It comes in Red color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/33/image1.jpg",
+      "thumb_images": [
+        "products/kids/33/thumb1.jpg",
+        "products/kids/33/thumb2.jpg",
+        "products/kids/33/thumb3.jpg",
+        "products/kids/33/thumb4.jpg",
+        "products/kids/33/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Boots"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Becket"
+        ],
+        "color": [
+          "Red"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r33a",
+          "reviewer_name": "Nisha",
+          "avatar": "avatars/nisha.png",
+          "location": "Kolkata",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Becket Boots in Red is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-08T17:43:27.082351"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 34,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Kickers Casual Grey",
+      "short_description": "Grey casual shoe",
+      "mrp": "3731.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This casual shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/34/image1.jpg",
+      "thumb_images": [
+        "products/mens/34/thumb1.jpg",
+        "products/mens/34/thumb2.jpg",
+        "products/mens/34/thumb3.jpg",
+        "products/mens/34/thumb4.jpg",
+        "products/mens/34/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r34a",
+          "reviewer_name": "Nisha",
+          "avatar": "avatars/nisha.png",
+          "location": "Jaipur",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Kickers Casual in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-10-03T17:43:27.082370"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 35,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lunar",
+      "name": "Marvel Lunar Blue",
+      "short_description": "Blue lunar shoe",
+      "mrp": "4520.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This lunar shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/35/image1.jpg",
+      "thumb_images": [
+        "products/brands/35/thumb1.jpg",
+        "products/brands/35/thumb2.jpg",
+        "products/brands/35/thumb3.jpg",
+        "products/brands/35/thumb4.jpg",
+        "products/brands/35/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lunar"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r35a",
+          "reviewer_name": "Rajni",
+          "avatar": "avatars/rajni.png",
+          "location": "Pune",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Lunar in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-10-06T17:43:27.082395"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 36,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Puma Clearance Orange",
+      "short_description": "Orange clearance shoe",
+      "mrp": "2597.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This clearance shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/36/image1.jpg",
+      "thumb_images": [
+        "products/offers/36/thumb1.jpg",
+        "products/offers/36/thumb2.jpg",
+        "products/offers/36/thumb3.jpg",
+        "products/offers/36/thumb4.jpg",
+        "products/offers/36/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r36a",
+          "reviewer_name": "Anita",
+          "avatar": "avatars/anita.png",
+          "location": "Jaipur",
+          "title": "Stylish & Durable",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Puma Clearance in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-09-18T17:43:27.082418"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 37,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Marvel Clearance Yellow",
+      "short_description": "Yellow clearance shoe",
+      "mrp": "4638.00",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This clearance shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Yellow color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/37/image1.jpg",
+      "thumb_images": [
+        "products/offers/37/thumb1.jpg",
+        "products/offers/37/thumb2.jpg",
+        "products/offers/37/thumb3.jpg",
+        "products/offers/37/thumb4.jpg",
+        "products/offers/37/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Yellow"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r37a",
+          "reviewer_name": "Simran",
+          "avatar": "avatars/simran.png",
+          "location": "Kolkata",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Clearance in Yellow is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-05-22T17:43:27.082436"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 38,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Lunar Becket Grey",
+      "short_description": "Grey becket shoe",
+      "mrp": "2536.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This becket shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/38/image1.jpg",
+      "thumb_images": [
+        "products/brands/38/thumb1.jpg",
+        "products/brands/38/thumb2.jpg",
+        "products/brands/38/thumb3.jpg",
+        "products/brands/38/thumb4.jpg",
+        "products/brands/38/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r38a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Hyderabad",
+          "title": "Good Value",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Lunar Becket in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-10-24T17:43:27.082454"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 39,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Ankle",
+      "name": "Lunar Ankle Pink",
+      "short_description": "Pink ankle shoe",
+      "mrp": "1396.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This ankle shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/39/image1.jpg",
+      "thumb_images": [
+        "products/womens/39/thumb1.jpg",
+        "products/womens/39/thumb2.jpg",
+        "products/womens/39/thumb3.jpg",
+        "products/womens/39/thumb4.jpg",
+        "products/womens/39/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Ankle"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r39a",
+          "reviewer_name": "Anita",
+          "avatar": "avatars/anita.png",
+          "location": "Pune",
+          "title": "Superb Choice",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Lunar Ankle in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-10T17:43:27.082473"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 40,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Buy 1 Get 1",
+      "name": "Adidas Buy 1 Get 1 Black",
+      "short_description": "Black buy 1 get 1 shoe",
+      "mrp": "3486.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This buy 1 get 1 shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/40/image1.jpg",
+      "thumb_images": [
+        "products/offers/40/thumb1.jpg",
+        "products/offers/40/thumb2.jpg",
+        "products/offers/40/thumb3.jpg",
+        "products/offers/40/thumb4.jpg",
+        "products/offers/40/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Buy 1 Get 1"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r40a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Bengaluru",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Adidas Buy 1 Get 1 in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-21T17:43:27.082490"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 41,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Pull on",
+      "name": "Skechers Pull on Green",
+      "short_description": "Green pull on shoe",
+      "mrp": "2610.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This pull on shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/41/image1.jpg",
+      "thumb_images": [
+        "products/womens/41/thumb1.jpg",
+        "products/womens/41/thumb2.jpg",
+        "products/womens/41/thumb3.jpg",
+        "products/womens/41/thumb4.jpg",
+        "products/womens/41/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Pull on"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r41a",
+          "reviewer_name": "Beverley",
+          "avatar": "avatars/beverley.png",
+          "location": "Hyderabad",
+          "title": "Excellent Quality",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Skechers Pull on in Green is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-04-01T17:43:27.082509"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 42,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lambretta",
+      "name": "Lambretta Lambretta Blue",
+      "short_description": "Blue lambretta shoe",
+      "mrp": "4837.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This lambretta shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/42/image1.jpg",
+      "thumb_images": [
+        "products/brands/42/thumb1.jpg",
+        "products/brands/42/thumb2.jpg",
+        "products/brands/42/thumb3.jpg",
+        "products/brands/42/thumb4.jpg",
+        "products/brands/42/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lambretta"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r42a",
+          "reviewer_name": "Anita",
+          "avatar": "avatars/anita.png",
+          "location": "Delhi",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Lambretta Lambretta in Blue is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-05-21T17:43:27.082527"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 43,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Marvel Becket White",
+      "short_description": "White becket shoe",
+      "mrp": "1296.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This becket shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/43/image1.jpg",
+      "thumb_images": [
+        "products/brands/43/thumb1.jpg",
+        "products/brands/43/thumb2.jpg",
+        "products/brands/43/thumb3.jpg",
+        "products/brands/43/thumb4.jpg",
+        "products/brands/43/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r43a",
+          "reviewer_name": "Yamini",
+          "avatar": "avatars/yamini.png",
+          "location": "Goa",
+          "title": "Excellent Quality",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Becket in White is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-09-25T17:43:27.082554"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 44,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Marvel Marvel Grey",
+      "short_description": "Grey marvel shoe",
+      "mrp": "2349.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This marvel shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/44/image1.jpg",
+      "thumb_images": [
+        "products/brands/44/thumb1.jpg",
+        "products/brands/44/thumb2.jpg",
+        "products/brands/44/thumb3.jpg",
+        "products/brands/44/thumb4.jpg",
+        "products/brands/44/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r44a",
+          "reviewer_name": "Tara",
+          "avatar": "avatars/tara.png",
+          "location": "Pune",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Marvel in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-24T17:43:27.082572"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 45,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Buy 1 Get 1",
+      "name": "Marvel Buy 1 Get 1 Orange",
+      "short_description": "Orange buy 1 get 1 shoe",
+      "mrp": "3824.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This buy 1 get 1 shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/45/image1.jpg",
+      "thumb_images": [
+        "products/offers/45/thumb1.jpg",
+        "products/offers/45/thumb2.jpg",
+        "products/offers/45/thumb3.jpg",
+        "products/offers/45/thumb4.jpg",
+        "products/offers/45/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Buy 1 Get 1"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r45a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Kolkata",
+          "title": "Superb Choice",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Marvel Buy 1 Get 1 in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-08-04T17:43:27.082591"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 46,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Skechers Sneakers Pink",
+      "short_description": "Pink sneakers shoe",
+      "mrp": "1865.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This sneakers shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/46/image1.jpg",
+      "thumb_images": [
+        "products/kids/46/thumb1.jpg",
+        "products/kids/46/thumb2.jpg",
+        "products/kids/46/thumb3.jpg",
+        "products/kids/46/thumb4.jpg",
+        "products/kids/46/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r46a",
+          "reviewer_name": "Arjun",
+          "avatar": "avatars/arjun.png",
+          "location": "Bengaluru",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Skechers Sneakers in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-28T17:43:27.082611"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 47,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Running",
+      "name": "Lambretta Running White",
+      "short_description": "White running shoe",
+      "mrp": "1354.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This running shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/47/image1.jpg",
+      "thumb_images": [
+        "products/mens/47/thumb1.jpg",
+        "products/mens/47/thumb2.jpg",
+        "products/mens/47/thumb3.jpg",
+        "products/mens/47/thumb4.jpg",
+        "products/mens/47/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Running"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r47a",
+          "reviewer_name": "Sonal",
+          "avatar": "avatars/sonal.png",
+          "location": "Mumbai",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Lambretta Running in White is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-05-20T17:43:27.082629"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 48,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Pull on",
+      "name": "Marvel Pull on Green",
+      "short_description": "Green pull on shoe",
+      "mrp": "3424.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This pull on shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/48/image1.jpg",
+      "thumb_images": [
+        "products/womens/48/thumb1.jpg",
+        "products/womens/48/thumb2.jpg",
+        "products/womens/48/thumb3.jpg",
+        "products/womens/48/thumb4.jpg",
+        "products/womens/48/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Pull on"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r48a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Hyderabad",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Marvel Pull on in Green is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-11-27T17:43:27.082647"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 49,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Chelsea",
+      "name": "Lunar Chelsea Grey",
+      "short_description": "Grey chelsea shoe",
+      "mrp": "4161.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This chelsea shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/49/image1.jpg",
+      "thumb_images": [
+        "products/womens/49/thumb1.jpg",
+        "products/womens/49/thumb2.jpg",
+        "products/womens/49/thumb3.jpg",
+        "products/womens/49/thumb4.jpg",
+        "products/womens/49/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Chelsea"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r49a",
+          "reviewer_name": "Maya",
+          "avatar": "avatars/maya.png",
+          "location": "Pune",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 4,
+            "quality": 5
+          },
+          "comment": "Lunar Chelsea in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-04T17:43:27.082664"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 50,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Kickers Sneakers Green",
+      "short_description": "Green sneakers shoe",
+      "mrp": "3780.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This sneakers shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/50/image1.jpg",
+      "thumb_images": [
+        "products/kids/50/thumb1.jpg",
+        "products/kids/50/thumb2.jpg",
+        "products/kids/50/thumb3.jpg",
+        "products/kids/50/thumb4.jpg",
+        "products/kids/50/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r50a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Kolkata",
+          "title": "Superb Choice",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Kickers Sneakers in Green is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-07-05T17:43:27.082684"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 51,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Lunar Marvel Pink",
+      "short_description": "Pink marvel shoe",
+      "mrp": "1115.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This marvel shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/51/image1.jpg",
+      "thumb_images": [
+        "products/brands/51/thumb1.jpg",
+        "products/brands/51/thumb2.jpg",
+        "products/brands/51/thumb3.jpg",
+        "products/brands/51/thumb4.jpg",
+        "products/brands/51/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r51a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Delhi",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Lunar Marvel in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-22T17:43:27.082703"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 52,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Trainers",
+      "name": "Skechers Trainers Blue",
+      "short_description": "Blue trainers shoe",
+      "mrp": "2339.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This trainers shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/52/image1.jpg",
+      "thumb_images": [
+        "products/kids/52/thumb1.jpg",
+        "products/kids/52/thumb2.jpg",
+        "products/kids/52/thumb3.jpg",
+        "products/kids/52/thumb4.jpg",
+        "products/kids/52/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r52a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Goa",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Skechers Trainers in Blue is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-26T17:43:27.082721"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 53,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lunar",
+      "name": "Skechers Lunar White",
+      "short_description": "White lunar shoe",
+      "mrp": "1801.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This lunar shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/53/image1.jpg",
+      "thumb_images": [
+        "products/brands/53/thumb1.jpg",
+        "products/brands/53/thumb2.jpg",
+        "products/brands/53/thumb3.jpg",
+        "products/brands/53/thumb4.jpg",
+        "products/brands/53/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lunar"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r53a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Delhi",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Skechers Lunar in White is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-29T17:43:27.082741"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 54,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Slider",
+      "name": "Reebok Slider Green",
+      "short_description": "Green slider shoe",
+      "mrp": "3192.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This slider shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/54/image1.jpg",
+      "thumb_images": [
+        "products/womens/54/thumb1.jpg",
+        "products/womens/54/thumb2.jpg",
+        "products/womens/54/thumb3.jpg",
+        "products/womens/54/thumb4.jpg",
+        "products/womens/54/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Slider"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r54a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Jaipur",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Reebok Slider in Green is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-10-20T17:43:27.082760"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 55,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lambretta",
+      "name": "Marvel Lambretta White",
+      "short_description": "White lambretta shoe",
+      "mrp": "2322.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This lambretta shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/55/image1.jpg",
+      "thumb_images": [
+        "products/brands/55/thumb1.jpg",
+        "products/brands/55/thumb2.jpg",
+        "products/brands/55/thumb3.jpg",
+        "products/brands/55/thumb4.jpg",
+        "products/brands/55/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lambretta"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r55a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Delhi",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Marvel Lambretta in White is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-12T17:43:27.082778"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 56,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Ankle",
+      "name": "Reebok Ankle Pink",
+      "short_description": "Pink ankle shoe",
+      "mrp": "4658.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This ankle shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/56/image1.jpg",
+      "thumb_images": [
+        "products/womens/56/thumb1.jpg",
+        "products/womens/56/thumb2.jpg",
+        "products/womens/56/thumb3.jpg",
+        "products/womens/56/thumb4.jpg",
+        "products/womens/56/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Ankle"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r56a",
+          "reviewer_name": "Arjun",
+          "avatar": "avatars/arjun.png",
+          "location": "Jaipur",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Reebok Ankle in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-09-17T17:43:27.082797"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 57,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Skechers Clearance Black",
+      "short_description": "Black clearance shoe",
+      "mrp": "3424.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This clearance shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/57/image1.jpg",
+      "thumb_images": [
+        "products/offers/57/thumb1.jpg",
+        "products/offers/57/thumb2.jpg",
+        "products/offers/57/thumb3.jpg",
+        "products/offers/57/thumb4.jpg",
+        "products/offers/57/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r57a",
+          "reviewer_name": "Nisha",
+          "avatar": "avatars/nisha.png",
+          "location": "Mumbai",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Skechers Clearance in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-04T17:43:27.082821"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 58,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Buy 1 Get 1",
+      "name": "Skechers Buy 1 Get 1 Blue",
+      "short_description": "Blue buy 1 get 1 shoe",
+      "mrp": "3569.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This buy 1 get 1 shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/58/image1.jpg",
+      "thumb_images": [
+        "products/offers/58/thumb1.jpg",
+        "products/offers/58/thumb2.jpg",
+        "products/offers/58/thumb3.jpg",
+        "products/offers/58/thumb4.jpg",
+        "products/offers/58/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Buy 1 Get 1"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r58a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Kolkata",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Skechers Buy 1 Get 1 in Blue is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-02T17:43:27.082848"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 59,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Pull on",
+      "name": "Lunar Pull on Blue",
+      "short_description": "Blue pull on shoe",
+      "mrp": "3528.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This pull on shoe from Lunar is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/59/image1.jpg",
+      "thumb_images": [
+        "products/womens/59/thumb1.jpg",
+        "products/womens/59/thumb2.jpg",
+        "products/womens/59/thumb3.jpg",
+        "products/womens/59/thumb4.jpg",
+        "products/womens/59/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Pull on"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Lunar"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r59a",
+          "reviewer_name": "Arjun",
+          "avatar": "avatars/arjun.png",
+          "location": "Kolkata",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Lunar Pull on in Blue is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-07-29T17:43:27.082872"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 60,
+    "fields": {
+      "type": "Womens",
+      "category": "Canvas",
+      "subcategory": "Lace up",
+      "name": "Skechers Lace up Orange",
+      "short_description": "Orange lace up shoe",
+      "mrp": "2757.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This lace up shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/60/image1.jpg",
+      "thumb_images": [
+        "products/womens/60/thumb1.jpg",
+        "products/womens/60/thumb2.jpg",
+        "products/womens/60/thumb3.jpg",
+        "products/womens/60/thumb4.jpg",
+        "products/womens/60/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lace up"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r60a",
+          "reviewer_name": "Tara",
+          "avatar": "avatars/tara.png",
+          "location": "Mumbai",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Skechers Lace up in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-02T17:43:27.082890"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 61,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Marvel Clearance Black",
+      "short_description": "Black clearance shoe",
+      "mrp": "4013.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This clearance shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/61/image1.jpg",
+      "thumb_images": [
+        "products/offers/61/thumb1.jpg",
+        "products/offers/61/thumb2.jpg",
+        "products/offers/61/thumb3.jpg",
+        "products/offers/61/thumb4.jpg",
+        "products/offers/61/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r61a",
+          "reviewer_name": "Maya",
+          "avatar": "avatars/maya.png",
+          "location": "Jaipur",
+          "title": "Excellent Quality",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Marvel Clearance in Black is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-01-04T17:43:27.082920"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 62,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Lambretta Sneakers Green",
+      "short_description": "Green sneakers shoe",
+      "mrp": "1517.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This sneakers shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/62/image1.jpg",
+      "thumb_images": [
+        "products/kids/62/thumb1.jpg",
+        "products/kids/62/thumb2.jpg",
+        "products/kids/62/thumb3.jpg",
+        "products/kids/62/thumb4.jpg",
+        "products/kids/62/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r62a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Goa",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Lambretta Sneakers in Green is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-01-15T17:43:27.082944"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 63,
+    "fields": {
+      "type": "Mens",
+      "category": "Shoes",
+      "subcategory": "Loafer",
+      "name": "Reebok Loafer Pink",
+      "short_description": "Pink loafer shoe",
+      "mrp": "2043.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This loafer shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/63/image1.jpg",
+      "thumb_images": [
+        "products/mens/63/thumb1.jpg",
+        "products/mens/63/thumb2.jpg",
+        "products/mens/63/thumb3.jpg",
+        "products/mens/63/thumb4.jpg",
+        "products/mens/63/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Loafer"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r63a",
+          "reviewer_name": "Yamini",
+          "avatar": "avatars/yamini.png",
+          "location": "Mumbai",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Reebok Loafer in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-12-29T17:43:27.083079"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 64,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Kickers Sneakers Brown",
+      "short_description": "Brown sneakers shoe",
+      "mrp": "4428.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This sneakers shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/64/image1.jpg",
+      "thumb_images": [
+        "products/kids/64/thumb1.jpg",
+        "products/kids/64/thumb2.jpg",
+        "products/kids/64/thumb3.jpg",
+        "products/kids/64/thumb4.jpg",
+        "products/kids/64/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r64a",
+          "reviewer_name": "Vandana",
+          "avatar": "avatars/vandana.png",
+          "location": "Mumbai",
+          "title": "Good Value",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Kickers Sneakers in Brown is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-01T17:43:27.083098"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 65,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Nike Casual Pink",
+      "short_description": "Pink casual shoe",
+      "mrp": "3049.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This casual shoe from Nike is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/65/image1.jpg",
+      "thumb_images": [
+        "products/mens/65/thumb1.jpg",
+        "products/mens/65/thumb2.jpg",
+        "products/mens/65/thumb3.jpg",
+        "products/mens/65/thumb4.jpg",
+        "products/mens/65/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Nike"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r65a",
+          "reviewer_name": "Arjun",
+          "avatar": "avatars/arjun.png",
+          "location": "Pune",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Nike Casual in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-04-12T17:43:27.083197"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 66,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Marvel Sneakers Yellow",
+      "short_description": "Yellow sneakers shoe",
+      "mrp": "4286.00",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This sneakers shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Yellow color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/66/image1.jpg",
+      "thumb_images": [
+        "products/kids/66/thumb1.jpg",
+        "products/kids/66/thumb2.jpg",
+        "products/kids/66/thumb3.jpg",
+        "products/kids/66/thumb4.jpg",
+        "products/kids/66/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Yellow"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r66a",
+          "reviewer_name": "Beverley",
+          "avatar": "avatars/beverley.png",
+          "location": "Goa",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Marvel Sneakers in Yellow is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-01-31T17:43:27.083227"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 67,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Nike Clearance Orange",
+      "short_description": "Orange clearance shoe",
+      "mrp": "3227.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This clearance shoe from Nike is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/67/image1.jpg",
+      "thumb_images": [
+        "products/offers/67/thumb1.jpg",
+        "products/offers/67/thumb2.jpg",
+        "products/offers/67/thumb3.jpg",
+        "products/offers/67/thumb4.jpg",
+        "products/offers/67/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Nike"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r67a",
+          "reviewer_name": "Rajni",
+          "avatar": "avatars/rajni.png",
+          "location": "Chennai",
+          "title": "Stylish & Durable",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Nike Clearance in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-17T17:43:27.083261"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 68,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Kickers Sneakers Red",
+      "short_description": "Red sneakers shoe",
+      "mrp": "4418.00",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This sneakers shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Red color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/68/image1.jpg",
+      "thumb_images": [
+        "products/kids/68/thumb1.jpg",
+        "products/kids/68/thumb2.jpg",
+        "products/kids/68/thumb3.jpg",
+        "products/kids/68/thumb4.jpg",
+        "products/kids/68/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Red"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r68a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Hyderabad",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Kickers Sneakers in Red is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-24T17:43:27.083291"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 69,
+    "fields": {
+      "type": "Kids",
+      "category": "Boys",
+      "subcategory": "Boots",
+      "name": "Crocs Boots Black",
+      "short_description": "Black boots shoe",
+      "mrp": "4516.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This boots shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/69/image1.jpg",
+      "thumb_images": [
+        "products/kids/69/thumb1.jpg",
+        "products/kids/69/thumb2.jpg",
+        "products/kids/69/thumb3.jpg",
+        "products/kids/69/thumb4.jpg",
+        "products/kids/69/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Boots"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r69a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Bengaluru",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Crocs Boots in Black is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-08-15T17:43:27.083312"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 70,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Sport",
+      "name": "Regatta Sport Grey",
+      "short_description": "Grey sport shoe",
+      "mrp": "4600.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This sport shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/70/image1.jpg",
+      "thumb_images": [
+        "products/womens/70/thumb1.jpg",
+        "products/womens/70/thumb2.jpg",
+        "products/womens/70/thumb3.jpg",
+        "products/womens/70/thumb4.jpg",
+        "products/womens/70/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sport"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r70a",
+          "reviewer_name": "Maya",
+          "avatar": "avatars/maya.png",
+          "location": "Lucknow",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Regatta Sport in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-20T17:43:27.083345"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 71,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Kickers",
+      "name": "Skechers Kickers Yellow",
+      "short_description": "Yellow kickers shoe",
+      "mrp": "4233.00",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This kickers shoe from Skechers is designed with high-quality materials for comfort, durability, and style. It comes in Yellow color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/71/image1.jpg",
+      "thumb_images": [
+        "products/brands/71/thumb1.jpg",
+        "products/brands/71/thumb2.jpg",
+        "products/brands/71/thumb3.jpg",
+        "products/brands/71/thumb4.jpg",
+        "products/brands/71/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Kickers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Skechers"
+        ],
+        "color": [
+          "Yellow"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r71a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Lucknow",
+          "title": "Superb Choice",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Skechers Kickers in Yellow is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-22T17:43:27.083365"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 72,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lunar",
+      "name": "Adidas Lunar Orange",
+      "short_description": "Orange lunar shoe",
+      "mrp": "1379.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This lunar shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/72/image1.jpg",
+      "thumb_images": [
+        "products/brands/72/thumb1.jpg",
+        "products/brands/72/thumb2.jpg",
+        "products/brands/72/thumb3.jpg",
+        "products/brands/72/thumb4.jpg",
+        "products/brands/72/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lunar"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r72a",
+          "reviewer_name": "Deepa",
+          "avatar": "avatars/deepa.png",
+          "location": "Pune",
+          "title": "Good Value",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Adidas Lunar in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-27T17:43:27.083383"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 73,
+    "fields": {
+      "type": "Womens",
+      "category": "Trainers",
+      "subcategory": "Chunky",
+      "name": "Marvel Chunky Brown",
+      "short_description": "Brown chunky shoe",
+      "mrp": "1306.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This chunky shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/73/image1.jpg",
+      "thumb_images": [
+        "products/womens/73/thumb1.jpg",
+        "products/womens/73/thumb2.jpg",
+        "products/womens/73/thumb3.jpg",
+        "products/womens/73/thumb4.jpg",
+        "products/womens/73/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Chunky"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r73a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Bengaluru",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Marvel Chunky in Brown is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-01-06T17:43:27.083401"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 74,
+    "fields": {
+      "type": "Womens",
+      "category": "Trainers",
+      "subcategory": "Chunky",
+      "name": "Puma Chunky Black",
+      "short_description": "Black chunky shoe",
+      "mrp": "3440.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This chunky shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/74/image1.jpg",
+      "thumb_images": [
+        "products/womens/74/thumb1.jpg",
+        "products/womens/74/thumb2.jpg",
+        "products/womens/74/thumb3.jpg",
+        "products/womens/74/thumb4.jpg",
+        "products/womens/74/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Chunky"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r74a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Pune",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Puma Chunky in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-07T17:43:27.083419"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 75,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Trainers",
+      "name": "Crocs Trainers Grey",
+      "short_description": "Grey trainers shoe",
+      "mrp": "3962.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This trainers shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/75/image1.jpg",
+      "thumb_images": [
+        "products/kids/75/thumb1.jpg",
+        "products/kids/75/thumb2.jpg",
+        "products/kids/75/thumb3.jpg",
+        "products/kids/75/thumb4.jpg",
+        "products/kids/75/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r75a",
+          "reviewer_name": "Sonal",
+          "avatar": "avatars/sonal.png",
+          "location": "Lucknow",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Crocs Trainers in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-29T17:43:27.083437"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 76,
+    "fields": {
+      "type": "Mens",
+      "category": "Sandals",
+      "subcategory": "Flip Flop",
+      "name": "Becket Flip Flop Pink",
+      "short_description": "Pink flip flop shoe",
+      "mrp": "4604.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This flip flop shoe from Becket is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/76/image1.jpg",
+      "thumb_images": [
+        "products/mens/76/thumb1.jpg",
+        "products/mens/76/thumb2.jpg",
+        "products/mens/76/thumb3.jpg",
+        "products/mens/76/thumb4.jpg",
+        "products/mens/76/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Flip Flop"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Becket"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r76a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Chennai",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Becket Flip Flop in Pink is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-02-13T17:43:27.083454"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 77,
+    "fields": {
+      "type": "Mens",
+      "category": "Boots",
+      "subcategory": "Pull on",
+      "name": "Nike Pull on Red",
+      "short_description": "Red pull on shoe",
+      "mrp": "2408.00",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This pull on shoe from Nike is designed with high-quality materials for comfort, durability, and style. It comes in Red color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/77/image1.jpg",
+      "thumb_images": [
+        "products/mens/77/thumb1.jpg",
+        "products/mens/77/thumb2.jpg",
+        "products/mens/77/thumb3.jpg",
+        "products/mens/77/thumb4.jpg",
+        "products/mens/77/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Pull on"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Nike"
+        ],
+        "color": [
+          "Red"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r77a",
+          "reviewer_name": "Priya",
+          "avatar": "avatars/priya.png",
+          "location": "Kolkata",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Nike Pull on in Red is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-06-26T17:43:27.083475"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 78,
+    "fields": {
+      "type": "Kids",
+      "category": "Boys",
+      "subcategory": "Trainers",
+      "name": "Lambretta Trainers Black",
+      "short_description": "Black trainers shoe",
+      "mrp": "4681.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This trainers shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/78/image1.jpg",
+      "thumb_images": [
+        "products/kids/78/thumb1.jpg",
+        "products/kids/78/thumb2.jpg",
+        "products/kids/78/thumb3.jpg",
+        "products/kids/78/thumb4.jpg",
+        "products/kids/78/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Trainers"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r78a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Pune",
+          "title": "Good Value",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Lambretta Trainers in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-06-02T17:43:27.083502"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 79,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Puma Becket Red",
+      "short_description": "Red becket shoe",
+      "mrp": "4792.00",
+      "colors": [
+        "Red"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This becket shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Red color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/79/image1.jpg",
+      "thumb_images": [
+        "products/brands/79/thumb1.jpg",
+        "products/brands/79/thumb2.jpg",
+        "products/brands/79/thumb3.jpg",
+        "products/brands/79/thumb4.jpg",
+        "products/brands/79/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Red"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r79a",
+          "reviewer_name": "Priya",
+          "avatar": "avatars/priya.png",
+          "location": "Pune",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Puma Becket in Red is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-02-02T17:43:27.083520"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 80,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Adidas Becket Pink",
+      "short_description": "Pink becket shoe",
+      "mrp": "3018.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This becket shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/80/image1.jpg",
+      "thumb_images": [
+        "products/brands/80/thumb1.jpg",
+        "products/brands/80/thumb2.jpg",
+        "products/brands/80/thumb3.jpg",
+        "products/brands/80/thumb4.jpg",
+        "products/brands/80/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r80a",
+          "reviewer_name": "Lakshmi",
+          "avatar": "avatars/lakshmi.png",
+          "location": "Lucknow",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Adidas Becket in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-25T17:43:27.083539"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 81,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Becket",
+      "name": "Puma Becket Orange",
+      "short_description": "Orange becket shoe",
+      "mrp": "3869.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This becket shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/81/image1.jpg",
+      "thumb_images": [
+        "products/brands/81/thumb1.jpg",
+        "products/brands/81/thumb2.jpg",
+        "products/brands/81/thumb3.jpg",
+        "products/brands/81/thumb4.jpg",
+        "products/brands/81/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Becket"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r81a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Mumbai",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Puma Becket in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-03T17:43:27.083566"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 82,
+    "fields": {
+      "type": "Offers",
+      "category": "Deals",
+      "subcategory": "Clearance",
+      "name": "Adidas Clearance Grey",
+      "short_description": "Grey clearance shoe",
+      "mrp": "4876.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This clearance shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/offers/82/image1.jpg",
+      "thumb_images": [
+        "products/offers/82/thumb1.jpg",
+        "products/offers/82/thumb2.jpg",
+        "products/offers/82/thumb3.jpg",
+        "products/offers/82/thumb4.jpg",
+        "products/offers/82/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Clearance"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r82a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Delhi",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Adidas Clearance in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-11-19T17:43:27.083585"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 83,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Lambretta Marvel Blue",
+      "short_description": "Blue marvel shoe",
+      "mrp": "2089.00",
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This marvel shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Blue color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/83/image1.jpg",
+      "thumb_images": [
+        "products/brands/83/thumb1.jpg",
+        "products/brands/83/thumb2.jpg",
+        "products/brands/83/thumb3.jpg",
+        "products/brands/83/thumb4.jpg",
+        "products/brands/83/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Blue"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r83a",
+          "reviewer_name": "Kavita",
+          "avatar": "avatars/kavita.png",
+          "location": "Kolkata",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Lambretta Marvel in Blue is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-11-16T17:43:27.083602"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 84,
+    "fields": {
+      "type": "Womens",
+      "category": "Canvas",
+      "subcategory": "Lace up",
+      "name": "Regatta Lace up Orange",
+      "short_description": "Orange lace up shoe",
+      "mrp": "4238.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This lace up shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/84/image1.jpg",
+      "thumb_images": [
+        "products/womens/84/thumb1.jpg",
+        "products/womens/84/thumb2.jpg",
+        "products/womens/84/thumb3.jpg",
+        "products/womens/84/thumb4.jpg",
+        "products/womens/84/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lace up"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r84a",
+          "reviewer_name": "Nisha",
+          "avatar": "avatars/nisha.png",
+          "location": "Goa",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Regatta Lace up in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-09-20T17:43:27.083619"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 85,
+    "fields": {
+      "type": "Mens",
+      "category": "Sandals",
+      "subcategory": "Slide",
+      "name": "Kickers Slide Pink",
+      "short_description": "Pink slide shoe",
+      "mrp": "1699.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This slide shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/85/image1.jpg",
+      "thumb_images": [
+        "products/mens/85/thumb1.jpg",
+        "products/mens/85/thumb2.jpg",
+        "products/mens/85/thumb3.jpg",
+        "products/mens/85/thumb4.jpg",
+        "products/mens/85/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Slide"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r85a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Chennai",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 4
+          },
+          "comment": "Kickers Slide in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-23T17:43:27.083636"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 86,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Adidas Marvel Brown",
+      "short_description": "Brown marvel shoe",
+      "mrp": "3067.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK6"
+      ],
+      "long_description": "This marvel shoe from Adidas is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/86/image1.jpg",
+      "thumb_images": [
+        "products/brands/86/thumb1.jpg",
+        "products/brands/86/thumb2.jpg",
+        "products/brands/86/thumb3.jpg",
+        "products/brands/86/thumb4.jpg",
+        "products/brands/86/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK6"
+          ]
+        },
+        "brands": [
+          "Adidas"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r86a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Bengaluru",
+          "title": "Good Value",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 4
+          },
+          "comment": "Adidas Marvel in Brown is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-07-29T17:43:27.083653"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 87,
+    "fields": {
+      "type": "Womens",
+      "category": "Boots",
+      "subcategory": "Chelsea",
+      "name": "Puma Chelsea Green",
+      "short_description": "Green chelsea shoe",
+      "mrp": "3748.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This chelsea shoe from Puma is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/87/image1.jpg",
+      "thumb_images": [
+        "products/womens/87/thumb1.jpg",
+        "products/womens/87/thumb2.jpg",
+        "products/womens/87/thumb3.jpg",
+        "products/womens/87/thumb4.jpg",
+        "products/womens/87/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Chelsea"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Puma"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r87a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Bengaluru",
+          "title": "Great Comfort",
+          "overall_rating": 5,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Puma Chelsea in Green is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-04-22T17:43:27.083671"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 88,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Sandals",
+      "name": "Lambretta Sandals Orange",
+      "short_description": "Orange sandals shoe",
+      "mrp": "4995.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This sandals shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/88/image1.jpg",
+      "thumb_images": [
+        "products/kids/88/thumb1.jpg",
+        "products/kids/88/thumb2.jpg",
+        "products/kids/88/thumb3.jpg",
+        "products/kids/88/thumb4.jpg",
+        "products/kids/88/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sandals"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r88a",
+          "reviewer_name": "Sheetal",
+          "avatar": "avatars/sheetal.png",
+          "location": "Chennai",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 5,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Lambretta Sandals in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-04-12T17:43:27.083688"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 89,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Crocs",
+      "name": "Reebok Crocs Black",
+      "short_description": "Black crocs shoe",
+      "mrp": "2084.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This crocs shoe from Reebok is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/89/image1.jpg",
+      "thumb_images": [
+        "products/brands/89/thumb1.jpg",
+        "products/brands/89/thumb2.jpg",
+        "products/brands/89/thumb3.jpg",
+        "products/brands/89/thumb4.jpg",
+        "products/brands/89/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Crocs"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Reebok"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r89a",
+          "reviewer_name": "Anita",
+          "avatar": "avatars/anita.png",
+          "location": "Delhi",
+          "title": "Stylish & Durable",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Reebok Crocs in Black is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-25T17:43:27.083705"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 90,
+    "fields": {
+      "type": "Mens",
+      "category": "Trainers",
+      "subcategory": "Casual",
+      "name": "Lambretta Casual Black",
+      "short_description": "Black casual shoe",
+      "mrp": "4778.00",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "UK9"
+      ],
+      "long_description": "This casual shoe from Lambretta is designed with high-quality materials for comfort, durability, and style. It comes in Black color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/90/image1.jpg",
+      "thumb_images": [
+        "products/mens/90/thumb1.jpg",
+        "products/mens/90/thumb2.jpg",
+        "products/mens/90/thumb3.jpg",
+        "products/mens/90/thumb4.jpg",
+        "products/mens/90/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Casual"
+        ],
+        "size": {
+          "Adult": [
+            "UK9"
+          ]
+        },
+        "brands": [
+          "Lambretta"
+        ],
+        "color": [
+          "Black"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r90a",
+          "reviewer_name": "Tara",
+          "avatar": "avatars/tara.png",
+          "location": "Kolkata",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 5
+          },
+          "comment": "Lambretta Casual in Black is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-03-27T17:43:27.083727"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 91,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Sandals",
+      "name": "Nike Sandals Orange",
+      "short_description": "Orange sandals shoe",
+      "mrp": "2108.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This sandals shoe from Nike is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/91/image1.jpg",
+      "thumb_images": [
+        "products/kids/91/thumb1.jpg",
+        "products/kids/91/thumb2.jpg",
+        "products/kids/91/thumb3.jpg",
+        "products/kids/91/thumb4.jpg",
+        "products/kids/91/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sandals"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Nike"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r91a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Delhi",
+          "title": "Excellent Quality",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Nike Sandals in Orange is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-12-28T17:43:27.084169"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 92,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Lunar",
+      "name": "Crocs Lunar Orange",
+      "short_description": "Orange lunar shoe",
+      "mrp": "2775.00",
+      "colors": [
+        "Orange"
+      ],
+      "sizes": [
+        "UK7"
+      ],
+      "long_description": "This lunar shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Orange color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/92/image1.jpg",
+      "thumb_images": [
+        "products/brands/92/thumb1.jpg",
+        "products/brands/92/thumb2.jpg",
+        "products/brands/92/thumb3.jpg",
+        "products/brands/92/thumb4.jpg",
+        "products/brands/92/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lunar"
+        ],
+        "size": {
+          "Adult": [
+            "UK7"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Orange"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r92a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Goa",
+          "title": "Excellent Quality",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Crocs Lunar in Orange is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-06-17T17:43:27.084218"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 93,
+    "fields": {
+      "type": "Womens",
+      "category": "Canvas",
+      "subcategory": "Lace up",
+      "name": "Regatta Lace up Grey",
+      "short_description": "Grey lace up shoe",
+      "mrp": "3614.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This lace up shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/93/image1.jpg",
+      "thumb_images": [
+        "products/womens/93/thumb1.jpg",
+        "products/womens/93/thumb2.jpg",
+        "products/womens/93/thumb3.jpg",
+        "products/womens/93/thumb4.jpg",
+        "products/womens/93/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Lace up"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r93a",
+          "reviewer_name": "Priya",
+          "avatar": "avatars/priya.png",
+          "location": "Chennai",
+          "title": "Great Comfort",
+          "overall_rating": 4,
+          "ratings": {
+            "fit": 3,
+            "comfort": 3,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Regatta Lace up in Grey is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2024-09-24T17:43:27.084249"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 94,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Sport",
+      "name": "Marvel Sport Brown",
+      "short_description": "Brown sport shoe",
+      "mrp": "4553.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This sport shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/94/image1.jpg",
+      "thumb_images": [
+        "products/womens/94/thumb1.jpg",
+        "products/womens/94/thumb2.jpg",
+        "products/womens/94/thumb3.jpg",
+        "products/womens/94/thumb4.jpg",
+        "products/womens/94/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sport"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r94a",
+          "reviewer_name": "Priya",
+          "avatar": "avatars/priya.png",
+          "location": "Lucknow",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Marvel Sport in Brown is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-05-21T17:43:27.084280"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 95,
+    "fields": {
+      "type": "Womens",
+      "category": "Sandals",
+      "subcategory": "Flip Flop",
+      "name": "Kickers Flip Flop Green",
+      "short_description": "Green flip flop shoe",
+      "mrp": "2780.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This flip flop shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/womens/95/image1.jpg",
+      "thumb_images": [
+        "products/womens/95/thumb1.jpg",
+        "products/womens/95/thumb2.jpg",
+        "products/womens/95/thumb3.jpg",
+        "products/womens/95/thumb4.jpg",
+        "products/womens/95/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Flip Flop"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r95a",
+          "reviewer_name": "Vandana",
+          "avatar": "avatars/vandana.png",
+          "location": "Jaipur",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Kickers Flip Flop in Green is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-02-25T17:43:27.084301"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 96,
+    "fields": {
+      "type": "Kids",
+      "category": "School Shoes",
+      "subcategory": "Sneakers",
+      "name": "Marvel Sneakers White",
+      "short_description": "White sneakers shoe",
+      "mrp": "1595.00",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "UK4"
+      ],
+      "long_description": "This sneakers shoe from Marvel is designed with high-quality materials for comfort, durability, and style. It comes in White color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/96/image1.jpg",
+      "thumb_images": [
+        "products/kids/96/thumb1.jpg",
+        "products/kids/96/thumb2.jpg",
+        "products/kids/96/thumb3.jpg",
+        "products/kids/96/thumb4.jpg",
+        "products/kids/96/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sneakers"
+        ],
+        "size": {
+          "Adult": [
+            "UK4"
+          ]
+        },
+        "brands": [
+          "Marvel"
+        ],
+        "color": [
+          "White"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r96a",
+          "reviewer_name": "Ishita",
+          "avatar": "avatars/ishita.png",
+          "location": "Bengaluru",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 5,
+            "comfort": 4,
+            "value_for_money": 3,
+            "quality": 3
+          },
+          "comment": "Marvel Sneakers in White is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-04-14T17:43:27.084321"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 97,
+    "fields": {
+      "type": "Mens",
+      "category": "Boots",
+      "subcategory": "Ankle",
+      "name": "Crocs Ankle Brown",
+      "short_description": "Brown ankle shoe",
+      "mrp": "4437.00",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "UK8"
+      ],
+      "long_description": "This ankle shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Brown color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/mens/97/image1.jpg",
+      "thumb_images": [
+        "products/mens/97/thumb1.jpg",
+        "products/mens/97/thumb2.jpg",
+        "products/mens/97/thumb3.jpg",
+        "products/mens/97/thumb4.jpg",
+        "products/mens/97/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Ankle"
+        ],
+        "size": {
+          "Adult": [
+            "UK8"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Brown"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r97a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Pune",
+          "title": "Superb Choice",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 3,
+            "value_for_money": 3,
+            "quality": 5
+          },
+          "comment": "Crocs Ankle in Brown is really good. Comfortable and worth the price.",
+          "recommend": true,
+          "created_at": "2025-01-14T17:43:27.084351"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 98,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Kickers",
+      "name": "Kickers Kickers Green",
+      "short_description": "Green kickers shoe",
+      "mrp": "2268.00",
+      "colors": [
+        "Green"
+      ],
+      "sizes": [
+        "UK3"
+      ],
+      "long_description": "This kickers shoe from Kickers is designed with high-quality materials for comfort, durability, and style. It comes in Green color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/98/image1.jpg",
+      "thumb_images": [
+        "products/brands/98/thumb1.jpg",
+        "products/brands/98/thumb2.jpg",
+        "products/brands/98/thumb3.jpg",
+        "products/brands/98/thumb4.jpg",
+        "products/brands/98/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Kickers"
+        ],
+        "size": {
+          "Adult": [
+            "UK3"
+          ]
+        },
+        "brands": [
+          "Kickers"
+        ],
+        "color": [
+          "Green"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r98a",
+          "reviewer_name": "Riya",
+          "avatar": "avatars/riya.png",
+          "location": "Lucknow",
+          "title": "Good Value",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 4,
+            "value_for_money": 5,
+            "quality": 4
+          },
+          "comment": "Kickers Kickers in Green is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-07-10T17:43:27.084380"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 99,
+    "fields": {
+      "type": "Brands",
+      "category": "Popular",
+      "subcategory": "Marvel",
+      "name": "Crocs Marvel Pink",
+      "short_description": "Pink marvel shoe",
+      "mrp": "1890.00",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This marvel shoe from Crocs is designed with high-quality materials for comfort, durability, and style. It comes in Pink color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/brands/99/image1.jpg",
+      "thumb_images": [
+        "products/brands/99/thumb1.jpg",
+        "products/brands/99/thumb2.jpg",
+        "products/brands/99/thumb3.jpg",
+        "products/brands/99/thumb4.jpg",
+        "products/brands/99/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Marvel"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Crocs"
+        ],
+        "color": [
+          "Pink"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r99a",
+          "reviewer_name": "Geeta",
+          "avatar": "avatars/geeta.png",
+          "location": "Pune",
+          "title": "Great Comfort",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 4,
+            "comfort": 5,
+            "value_for_money": 4,
+            "quality": 3
+          },
+          "comment": "Crocs Marvel in Pink is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2025-03-23T17:43:27.084406"
+        }
+      ]
+    }
+  },
+  {
+    "model": "contact.product",
+    "pk": 100,
+    "fields": {
+      "type": "Kids",
+      "category": "Girls",
+      "subcategory": "Sandals",
+      "name": "Regatta Sandals Grey",
+      "short_description": "Grey sandals shoe",
+      "mrp": "1530.00",
+      "colors": [
+        "Grey"
+      ],
+      "sizes": [
+        "UK5"
+      ],
+      "long_description": "This sandals shoe from Regatta is designed with high-quality materials for comfort, durability, and style. It comes in Grey color and is perfect for everyday use, casual outings, or sports activities. Provides excellent fit and support.",
+      "main_image": "products/kids/100/image1.jpg",
+      "thumb_images": [
+        "products/kids/100/thumb1.jpg",
+        "products/kids/100/thumb2.jpg",
+        "products/kids/100/thumb3.jpg",
+        "products/kids/100/thumb4.jpg",
+        "products/kids/100/thumb5.jpg"
+      ],
+      "filters": {
+        "style": [
+          "Sandals"
+        ],
+        "size": {
+          "Adult": [
+            "UK5"
+          ]
+        },
+        "brands": [
+          "Regatta"
+        ],
+        "color": [
+          "Grey"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "r100a",
+          "reviewer_name": "Meera",
+          "avatar": "avatars/meera.png",
+          "location": "Kolkata",
+          "title": "Superb Choice",
+          "overall_rating": 3,
+          "ratings": {
+            "fit": 3,
+            "comfort": 5,
+            "value_for_money": 5,
+            "quality": 3
+          },
+          "comment": "Regatta Sandals in Grey is really good. Comfortable and worth the price.",
+          "recommend": false,
+          "created_at": "2024-12-04T17:43:27.084425"
+        }
+      ]
+    }
+  }
+]
